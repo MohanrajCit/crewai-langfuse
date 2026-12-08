@@ -1,0 +1,5 @@
+crewai[openai]
+langfuse
+openinference-instrumentation-crewai
+openinference-instrumentation-openai
+python-dotenv
